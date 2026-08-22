@@ -1,8 +1,12 @@
 msac';sacmas'c;massac
 ;asmcascm
   html
+<<<<<<< HEAD
 added new line 
 
 engitrix
 
 hi engitrix
+=======
+hi shariq 
+>>>>>>> 56dbcd35511e005c7f53ef83fa1fb12c264a6a4d
