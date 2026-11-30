@@ -1,6 +1,14 @@
 msac';sacmas'c;massac
 ;asmcascm
   html
+<<<<<<< HEAD
 added new line 
 
-engitrix 
+engitrix
+
+hi engitrix
+=======
+hi shariq 
+
+hello world 
+hello world 2
